@@ -26,7 +26,7 @@ jobs:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   sast:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     permissions:
         contents: read
