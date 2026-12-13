@@ -58,3 +58,9 @@ jobs:
             python -m pip install pytest
     - name: run tests
       run: python -m pytest -v
+
+    - name: Inspect repository
+      run: |
+            pwd
+            ls -la
+            find . -maxdepth 3 -name "pyproject.toml"
